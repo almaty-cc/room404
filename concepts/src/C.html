@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ROOM 404 — C Iridescent Cards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Onest:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--rim:#C9B8FF;--rim2:#FFC2E0;--ink:#16131F;--mute:#77738A;--bg:#F2F0F8}
+*{box-sizing:border-box;margin:0;padding:0}svg{overflow:visible}button{border:0;font:inherit;color:inherit}
+html,body{background:#111}
+.screen{position:relative;width:390px;height:844px;margin:0 auto;overflow:hidden;font-family:Onest,system-ui,sans-serif;color:var(--ink);
+  background:radial-gradient(70% 40% at 80% 0%,#E9E3FF,transparent 70%),radial-gradient(60% 40% at 0% 60%,#FFEFF7,transparent 70%),var(--bg)}
+.top{position:absolute;left:18px;right:16px;top:44px;display:flex;align-items:center;gap:10px}
+.mark{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;font:900 11px Unbounded;color:#fff;
+  background:conic-gradient(from 200deg,#7B55FF,#FF6FB5,#FFB36B,#6FD3FF,#7B55FF);box-shadow:inset 0 1px 2px rgba(255,255,255,.6),0 6px 14px rgba(123,85,255,.3)}
+.brand{font:800 16px/1.05 Onest;letter-spacing:-.01em}.brand small{display:block;font:500 11px Onest;color:var(--mute)}
+.icon-btn{margin-left:auto;width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--ink);
+  box-shadow:0 6px 18px rgba(60,40,120,.10),inset 0 -1px 0 rgba(0,0,0,.04)}
+.icon-btn svg{width:22px;height:22px}
+.hero-card{position:absolute;left:16px;right:16px;top:146px;height:306px;border-radius:34px;overflow:hidden;
+  background:
+   radial-gradient(60% 70% at 85% 30%,rgba(255,255,255,.9),transparent 60%),
+   radial-gradient(70% 80% at 10% 100%,#C8F0FF,transparent 60%),
+   radial-gradient(70% 80% at 100% 100%,#FFC9E4,transparent 60%),
+   linear-gradient(135deg,#E3DAFF,#F5E9FF 45%,#FFE3F1 70%,#D9F1FF);
+  box-shadow:0 20px 40px rgba(90,60,170,.14),inset 0 1px 0 #fff}
+.hero-card::before{content:"";position:absolute;inset:0;border-radius:inherit;
+  background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 45%,transparent 60%);mix-blend-mode:soft-light}
+.hc-text{position:absolute;left:22px;top:22px;width:190px}
+.kicker{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:13px;background:rgba(255,255,255,.75);
+  font:700 11px Onest;color:#5B3BE0;backdrop-filter:blur(8px)}
+.kicker i{width:7px;height:7px;border-radius:50%;background:#FF4F8B;box-shadow:0 0 0 3px rgba(255,79,139,.2)}
+h1{margin-top:14px;font:900 40px/.92 Onest;letter-spacing:-.045em;font-style:italic;color:#2A1F5C}
+h1 em{font-style:italic;background:linear-gradient(90deg,#6A3BFF,#E8459E);-webkit-background-clip:text;color:transparent}
+.hc-sub{margin-top:10px;font:500 13px/1.35 Onest;color:#5E5878;width:150px}
+.hero{position:absolute;left:184px;top:96px;width:214px;height:236px;filter:drop-shadow(0 20px 18px rgba(90,40,160,.28))}
+.spark{position:absolute}
+/* mini board readability probe */
+.probe{position:absolute;left:22px;bottom:20px;display:flex;align-items:center;gap:8px;padding:6px 10px 6px 6px;border-radius:16px;
+  background:rgba(255,255,255,.7);backdrop-filter:blur(8px);font:700 11px/1.15 Onest;color:#4A4466}
+.cells{display:grid;grid-template-columns:repeat(3,26px);gap:3px}
+.cells span{width:26px;height:26px;border-radius:7px;background:#EDE8FF;position:relative}
+.cells span.w::after{content:"";position:absolute;left:-2px;right:-2px;top:-4px;height:4px;border-radius:2px;background:#7B55FF}
+.cells svg{position:absolute;inset:1px;width:24px;height:24px}
+.sec{position:absolute;left:20px;right:20px;top:470px;display:flex;justify-content:space-between;align-items:baseline}
+.sec b{font:800 20px Onest;letter-spacing:-.02em}.sec small{font:600 12px Onest;color:var(--mute)}
+.grid{position:absolute;left:16px;right:16px;top:508px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{position:relative;height:104px;border-radius:26px;background:#fff;padding:14px 14px;overflow:hidden;font:800 15px/1.1 Onest;
+  box-shadow:0 10px 24px rgba(60,40,120,.07)}
+.card small{display:block;margin-top:4px;font:500 11px Onest;color:var(--mute)}
+.card .tile{position:absolute;right:-14px;bottom:-16px;width:96px;height:96px;border-radius:28px}
+.card svg{position:absolute}
+.t1{background:linear-gradient(140deg,#E6DCFF,#C9B8FF 50%,#FFD3EC)}
+.t2{background:linear-gradient(140deg,#FFE7D1,#FFC2A6 50%,#FFD9F0)}
+.t3{background:linear-gradient(140deg,#FFF4C2,#FFDE7A 50%,#FFE0B8)}
+.t4{background:linear-gradient(140deg,#D6F3FF,#B9D9FF 50%,#E4D6FF)}
+.cta{position:absolute;left:16px;right:16px;bottom:24px;height:64px;border-radius:22px;background:#1C1A24;color:#fff;display:flex;align-items:center;
+  padding:0 8px 0 24px;font:700 19px Onest;box-shadow:0 16px 30px rgba(28,26,36,.28),inset 0 1px 0 rgba(255,255,255,.12)}
+.cta small{margin-left:10px;font:500 12px Onest;color:#A9A5BA}
+.cta .ar{margin-left:auto;width:48px;height:48px;border-radius:16px;display:grid;place-items:center;color:#1C1A24;
+  background:conic-gradient(from 210deg,#D4C6FF,#FFC9E6,#FFE2B8,#C6EEFF,#D4C6FF)}
+.cta .ar svg{width:22px;height:22px}
+</style></head>
+<body><!--KIT-->
+<div class="screen">
+  <div class="top">
+    <div class="mark">404</div>
+    <div class="brand">ROOM 404<small>Добрый вечер, жилец</small></div>
+    <button class="icon-btn" aria-label="Настройки"><svg><use href="#i-gear"/></svg></button>
+  </div>
+
+  <section class="hero-card">
+    <div class="hc-text">
+      <span class="kicker"><i></i>Квартира открыта</span>
+      <h1>Стены<br>ходят <em>сами</em></h1>
+      <p class="hc-sub">Доведи фишку до края первым.</p>
+    </div>
+    <svg class="spark" style="left:168px;top:34px;width:34px;height:34px;transform:rotate(14deg)" viewBox="0 0 100 100"><use href="#k-star-pink"/></svg>
+    <svg class="spark" style="left:318px;top:40px;width:22px;height:22px" viewBox="0 0 100 100"><use href="#k-star"/></svg>
+    <div class="probe">
+      <div class="cells">
+        <span></span><span class="w"></span><span></span>
+        <span></span><span><svg viewBox="0 0 300 330"><use href="#hero"/></svg></span><span></span>
+      </div>
+      <div>Квартик<br><span style="font-weight:500;color:#8A84A3">на клетке 26 px</span></div>
+    </div>
+  </section>
+  <svg class="hero" viewBox="0 0 300 330"><use href="#hero"/></svg>
+
+  <div class="sec"><b>Разделы</b><small>сезон 01</small></div>
+  <div class="grid">
+    <div class="card">Персонажи<small>3 жильца</small><div class="tile t1"></div>
+      <svg style="right:0;bottom:-10px;width:78px;height:86px" viewBox="0 0 300 330"><use href="#hero"/></svg></div>
+    <div class="card">Комнаты<small>3 открыто</small><div class="tile t2"></div>
+      <svg style="right:2px;bottom:-12px;width:80px;height:88px" viewBox="0 0 100 110"><use href="#k-door"/></svg></div>
+    <div class="card">Достижения<small>7 из 24</small><div class="tile t3"></div>
+      <svg style="right:4px;bottom:-14px;width:70px;height:78px;transform:rotate(10deg)" viewBox="0 0 100 110"><use href="#k-medal"/></svg></div>
+    <div class="card">Как играть<small>1 минута</small><div class="tile t4"></div>
+      <svg style="right:-6px;bottom:-14px;width:88px;height:88px" viewBox="0 0 100 100"><use href="#k-board"/></svg></div>
+  </div>
+
+  <button class="cta">Играть<small>против бота · 10 стен</small><span class="ar"><svg><use href="#i-arrow"/></svg></span></button>
+</div>
+</body></html>

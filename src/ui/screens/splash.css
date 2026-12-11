@@ -1,0 +1,18 @@
+/* Заставка: картинка целиком (contain), поля — её же размытая копия; плавное появление и лёгкий наезд. */
+.splash { position:fixed; inset:0; z-index:100; overflow:hidden; overflow:clip; background:#f2a98c; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+.sp-fill { position:absolute; inset:-40px; background-size:cover; background-position:center; filter:blur(36px) saturate(1.05); opacity:0; transition:opacity .5s ease; }
+.sp-img { position:absolute; inset:0; margin:auto; width:min(100vw, 100dvh * 0.5625); height:min(100dvh, 100vw * 16 / 9); -webkit-mask-image:linear-gradient(transparent, #000 9%, #000 91%, transparent); mask-image:linear-gradient(transparent, #000 9%, #000 91%, transparent); opacity:0; transform:scale(1.06); transition:opacity .7s ease, transform 3.2s cubic-bezier(.2,.7,.2,1); user-select:none; -webkit-user-drag:none; }
+.splash.in .sp-fill { opacity:.9; }
+.splash.in .sp-img { opacity:1; transform:scale(1); }
+.splash .sp-tap { position:absolute; left:50%; bottom:calc(28px + var(--safe-b, 0px)); translate:-50% 0; padding:12px 22px; border-radius:999px; font-size:16px; font-weight:650; letter-spacing:-.01em; color:var(--ink, #1f1714); white-space:nowrap; opacity:0; }
+.splash.in .sp-tap { animation:sp-tap-in .6s ease .9s both, sp-pulse 1.8s ease-in-out 1.5s infinite; }
+@keyframes sp-tap-in { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:none; } }
+@keyframes sp-pulse { 50% { transform:scale(1.05); } }
+.splash.out { pointer-events:none; animation:sp-out .52s cubic-bezier(.4,0,.2,1) both; }
+@keyframes sp-out { to { opacity:0; transform:scale(1.04); } }
+@media (prefers-reduced-motion: reduce) {
+  .sp-img { transform:none; transition:opacity .2s linear; }
+  .splash.in .sp-tap { animation:none; opacity:1; }
+  .splash.out { animation:sp-fade .15s linear both; }
+  @keyframes sp-fade { to { opacity:0; } }
+}

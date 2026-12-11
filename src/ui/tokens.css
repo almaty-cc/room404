@@ -1,0 +1,82 @@
+/* ROOM 404 — дизайн-токены. Шрифт Onest: SIL OFL 1.1, см. public/fonts/OFL.txt */
+@font-face {
+  font-family: 'Onest'; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url('/fonts/onest-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Onest'; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url('/fonts/onest-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  /* Цвета игроков — ЕДИНСТВЕННОЕ место. P0 Тимур — синий свитер, P1 Ника — красный свитер. */
+  --p0: #2546D8; --p0-hi: #6C8BFF; --p0-lo: #16289A;
+  --p1: #E0262F; --p1-hi: #FF7A6E; --p1-lo: #A3121C;
+
+  --cream: #FFF6EC; --peach: #FFD9BC; --apricot: #FFB27A; --orange: #FF7A1A; --orange-deep: #E85A00;
+  --bg-room: #FBE8D6; --bg-deep: #F3CFAF;
+  --ink: #1F1714; --ink-soft: #6E5D54; --ink-mute: #9C8A80;
+  --error: #E5342B; --ok: #22B573;
+  --glass-fill: rgba(255,250,245,.46); --glass-fill-lite: rgba(255,250,245,.9);
+  --glass-stroke: rgba(255,255,255,.85); --glass-shade: rgba(150,80,40,.10);
+
+  --font: 'Onest', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-body: var(--font);
+
+  --r-xs: 10px; --r-sm: 16px; --r-md: 22px; --r-lg: 30px; --r-pill: 999px;
+  --sh-1: 0 1px 2px rgba(90,45,20,.10), 0 2px 8px rgba(90,45,20,.08);
+  --sh-2: 0 10px 28px -8px rgba(110,55,20,.28);
+  --sh-3: 0 22px 48px -14px rgba(110,55,20,.38);
+
+  --ease: cubic-bezier(.2,.75,.1,1);
+  --ease-spring: cubic-bezier(.34,1.56,.64,1);
+  --ease-soft: cubic-bezier(.2,.75,.25,1.08);
+  --ease-out: var(--ease);
+  --d1: 120ms; --d2: 240ms; --d3: 420ms; --d4: 700ms;
+  --t-press: 90ms; --t-release: 300ms;
+
+  --pad: 18px; --gap: 10px; --hit: 48px;
+}
+@supports (transition-timing-function: linear(0, 1)) {
+  :root { --ease-spring: linear(0, .009, .035 2.1%, .141, .281 6.7%, .723 12.9%, .938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, .991, .977 51%, .974 53.8%, .975 57.1%, .997 69.8%, 1.003 76.9%, 1); }
+}
+
+/* Liquid Glass: blur+saturate, внутренний свет; ::before — блик под пальцем (--gx/--gy из motion/glare.ts);
+   ::after — преломляющая обводка (градиент через mask-composite). Lite и браузеры без backdrop-filter — плотная заливка. */
+.g-glass, .glass {
+  --gx: 28%; --gy: 0%;
+  isolation: isolate;
+  background-color: var(--glass-fill);
+  background-image: linear-gradient(165deg, rgba(255,255,255,.5), rgba(255,255,255,0) 50%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%); backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid rgba(255,255,255,.55);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -8px 16px -10px var(--glass-shade), var(--sh-2);
+}
+:where(.g-glass, .glass) { position: relative; }
+.g-glass::before, .glass::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(140px circle at var(--gx) var(--gy), rgba(255,255,255,.7), rgba(255,255,255,0) 70%);
+  opacity: .6; transition: opacity var(--d2) var(--ease);
+}
+.g-glass:active::before, .glass:active::before { opacity: 1; }
+.g-glass::after, .glass::after {
+  content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1.2px; pointer-events: none;
+  background: linear-gradient(140deg, rgba(255,255,255,1), rgba(255,255,255,.25) 30%, rgba(255,255,255,0) 55%, rgba(255,200,160,.55) 85%, rgba(255,255,255,.8));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+.lite .g-glass, .lite .glass { background-color: var(--glass-fill-lite); -webkit-backdrop-filter: none; backdrop-filter: none; }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .g-glass, .glass { background-color: var(--glass-fill-lite); }
+}
+
+/* Пружинящее нажатие */
+.spring { transition: transform var(--t-release) var(--ease-spring), box-shadow var(--d2) var(--ease), filter var(--d2) var(--ease), opacity var(--d2) var(--ease); }
+.spring:active:not(:disabled) { transform: scale(.95); transition-duration: var(--t-press); transition-timing-function: var(--ease); }
+
+@media (prefers-reduced-motion: reduce) {
+  .spring, .spring:active:not(:disabled) { transform: none; transition: opacity .15s linear; }
+  .g-glass::before, .glass::before { transition: none; }
+}

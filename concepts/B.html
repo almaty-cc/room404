@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ROOM 404 — B Candy Gradient</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Onest:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--rim:#FFB8E6;--rim2:#B9A6FF;--ink:#1A1030;--violet:#6A3BFF}
+*{box-sizing:border-box;margin:0;padding:0}svg{overflow:visible}button{border:0;font:inherit;color:inherit}
+html,body{background:#111}
+.screen{position:relative;width:390px;height:844px;margin:0 auto;overflow:hidden;font-family:Onest,system-ui,sans-serif;color:#fff;
+  background:
+   radial-gradient(60% 40% at 50% 47%,rgba(255,206,120,.85),transparent 70%),
+   radial-gradient(80% 50% at 100% 30%,rgba(255,90,170,.9),transparent 70%),
+   radial-gradient(90% 60% at 0% 10%,#4B1FD8 0%,transparent 70%),
+   linear-gradient(170deg,#3A14B8 0%,#7B2BE8 30%,#E8459E 58%,#FF8A4C 78%,#FFC36B 100%)}
+.screen::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.12;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.top{position:absolute;left:18px;right:16px;top:44px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:8px;font:800 14px Onest;letter-spacing:.02em}
+.logo i{width:30px;height:30px;border-radius:10px;background:#fff;color:var(--violet);display:grid;place-items:center;font:900 10px Unbounded;font-style:normal}
+.logo small{display:block;font:500 10px Onest;opacity:.75;letter-spacing:0}
+.glass{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(145deg,rgba(255,255,255,.38),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.45);
+  backdrop-filter:blur(14px);box-shadow:inset 0 1px 1px rgba(255,255,255,.6),0 8px 20px rgba(40,0,90,.25)}
+.glass svg{width:22px;height:22px}
+h1{position:absolute;left:18px;right:10px;top:104px;font:900 70px/.86 Onest;letter-spacing:-.055em;text-transform:lowercase}
+h1 .r{display:block;text-align:right;padding-right:6px}
+.coin{position:absolute;right:20px;top:96px;width:58px;height:58px}
+.sub{position:absolute;left:20px;top:176px;width:160px;font:700 11px/1.3 Onest;letter-spacing:.04em;text-transform:uppercase}
+.sub span{display:block;font:500 11px/1.35 Onest;text-transform:none;letter-spacing:0;opacity:.85;margin-top:6px}
+.obj{position:absolute}
+.hero{position:absolute;left:96px;top:236px;width:236px;height:260px;filter:drop-shadow(0 26px 24px rgba(60,0,80,.35))}
+.halo{position:absolute;left:70px;top:250px;width:290px;height:290px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,240,200,.75),rgba(255,180,120,.25) 45%,transparent 70%)}
+.ring{position:absolute;left:58px;top:430px;width:300px;height:70px;border-radius:50%;border:2px solid rgba(255,255,255,.55);
+  box-shadow:0 0 24px rgba(255,255,255,.5),inset 0 0 18px rgba(255,255,255,.35);transform:rotate(-6deg)}
+.badge{position:absolute;right:18px;top:300px;width:92px;padding:12px 10px;border-radius:22px;text-align:center;color:var(--ink);
+  background:rgba(255,255,255,.9);box-shadow:0 12px 26px rgba(60,0,90,.25);font:700 10px/1.25 Onest;transform:rotate(5deg)}
+.badge b{display:block;font:900 26px/1 Unbounded;color:var(--violet);margin-bottom:2px}
+.sheet{position:absolute;left:0;right:0;bottom:0;height:340px;background:#FBFAFF;border-radius:38px 38px 0 0;color:var(--ink);
+  padding:22px 16px 0;box-shadow:0 -14px 40px rgba(60,0,90,.2)}
+.sheet .row{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:22px;padding:0 4px}
+.sheet .row b{font:900 22px/1 Onest;letter-spacing:-.03em}
+.sheet .row small{font:600 11px Onest;color:#8A84A3}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px}
+.card{position:relative;height:84px;border-radius:24px;padding:14px;background:#F0ECFF;overflow:visible;font:800 15px/1.1 Onest;letter-spacing:-.01em}
+.card small{display:block;font:500 11px Onest;color:#7D7798;margin-top:4px;letter-spacing:0}
+.card svg{position:absolute}
+.c1{background:linear-gradient(140deg,#F1ECFF,#E4DAFF)}
+.c2{background:linear-gradient(140deg,#FFF0E4,#FFE0CF)}
+.c3{background:linear-gradient(140deg,#FFF6D8,#FFEBB0)}
+.c4{background:linear-gradient(140deg,#FFE9F3,#FFD6EA)}
+.cta{position:absolute;left:16px;right:16px;bottom:22px;height:62px;border-radius:31px;display:flex;align-items:center;padding:0 7px 0 24px;
+  color:#fff;font:800 20px Onest;background:linear-gradient(100deg,#5B22F0,#8E3BFF 55%,#E8459E);
+  box-shadow:0 14px 28px rgba(106,59,255,.4),inset 0 1px 0 rgba(255,255,255,.35)}
+.cta small{font:600 12px Onest;opacity:.8;margin-left:10px}
+.cta .ar{margin-left:auto;width:48px;height:48px;border-radius:50%;background:#fff;color:#1A1030;display:grid;place-items:center}
+.cta .ar svg{width:22px;height:22px}
+</style></head>
+<body><svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+<defs>
+  <!-- ========== HERO «Квартик» — заводной жилец квартиры 404 ========== -->
+  <radialGradient id="hb" cx=".36" cy=".28" r=".85">
+    <stop offset="0" stop-color="#FFF6B8"/><stop offset=".28" stop-color="#FFDF3D"/>
+    <stop offset=".66" stop-color="#FFB414"/><stop offset="1" stop-color="#E9780A"/>
+  </radialGradient>
+  <radialGradient id="hbd" cx=".4" cy=".25" r=".9">
+    <stop offset="0" stop-color="#FFE768"/><stop offset=".6" stop-color="#FFA90F"/><stop offset="1" stop-color="#D2650A"/>
+  </radialGradient>
+  <radialGradient id="heye" cx=".38" cy=".32" r=".75">
+    <stop offset="0" stop-color="#fff"/><stop offset=".62" stop-color="#F7F4F2"/><stop offset="1" stop-color="#C9C0C8"/>
+  </radialGradient>
+  <radialGradient id="hpup" cx=".35" cy=".3" r=".8">
+    <stop offset="0" stop-color="#3A2C4A"/><stop offset="1" stop-color="#0C0812"/>
+  </radialGradient>
+  <linearGradient id="hkey" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F3EEFF"/><stop offset=".35" stop-color="#C9B6FF"/><stop offset=".7" stop-color="#8E6BFF"/><stop offset="1" stop-color="#5B3BE0"/>
+  </linearGradient>
+  <linearGradient id="hfob" x1="0" y1="0" x2=".9" y2="1">
+    <stop offset="0" stop-color="#FF8FA6"/><stop offset=".5" stop-color="#FF3D6A"/><stop offset="1" stop-color="#C21048"/>
+  </linearGradient>
+  <linearGradient id="hmouth" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3B0B1E"/><stop offset="1" stop-color="#7A1838"/>
+  </linearGradient>
+  <filter id="hb2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+  <filter id="hb6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="hb14" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer>
+  </filter>
+  <filter id="stk" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="1.2" flood-color="#6a2a00" flood-opacity=".35"/>
+  </filter>
+  <clipPath id="hclip"><path d="M150 46C226 46 268 104 268 178C268 254 224 304 150 304C76 304 32 254 32 178C32 104 74 46 150 46Z"/></clipPath>
+  <clipPath id="eyeL"><circle cx="110" cy="84" r="33"/></clipPath>
+  <clipPath id="eyeR"><circle cx="192" cy="80" r="35"/></clipPath>
+
+  <symbol id="hero" viewBox="0 0 300 330" overflow="visible">
+    <!-- contact shadow -->
+    <ellipse cx="150" cy="316" rx="104" ry="11" fill="#1a0b2e" opacity=".32" filter="url(#hb6)"/>
+    <ellipse cx="150" cy="312" rx="70" ry="5" fill="#1a0b2e" opacity=".35" filter="url(#hb2)"/>
+    <!-- wind-up key (behind head) -->
+    <g transform="rotate(-14 150 40)">
+      <rect x="143" y="2" width="14" height="44" rx="5" fill="url(#hkey)"/>
+      <path d="M150 12C134 -10 104 -8 104 10C104 28 134 30 150 12Z M150 12C166 -10 196 -8 196 10C196 28 166 30 150 12Z" fill="url(#hkey)" stroke="#5B3BE0" stroke-opacity=".25" stroke-width="1.5"/>
+      <ellipse cx="122" cy="5" rx="9" ry="4" fill="#fff" opacity=".85" filter="url(#hb2)"/>
+      <ellipse cx="174" cy="5" rx="7" ry="3" fill="#fff" opacity=".7" filter="url(#hb2)"/>
+      <circle cx="150" cy="12" r="6" fill="#E9E1FF"/><ellipse cx="127" cy="11" rx="8" ry="5" fill="#4A2BC4" opacity=".55"/><ellipse cx="173" cy="11" rx="8" ry="5" fill="#4A2BC4" opacity=".55"/><rect x="141" y="30" width="18" height="6" rx="3" fill="#7B55FF"/>
+    </g>
+    <!-- feet -->
+    <ellipse cx="108" cy="298" rx="34" ry="19" fill="url(#hbd)"/>
+    <ellipse cx="194" cy="298" rx="34" ry="19" fill="url(#hbd)"/>
+    <ellipse cx="100" cy="291" rx="14" ry="5" fill="#FFF3A8" opacity=".6" filter="url(#hb2)"/>
+    <ellipse cx="186" cy="291" rx="14" ry="5" fill="#FFF3A8" opacity=".6" filter="url(#hb2)"/>
+    <!-- arms -->
+    <ellipse cx="40" cy="214" rx="20" ry="30" transform="rotate(24 40 214)" fill="url(#hbd)"/>
+    <ellipse cx="262" cy="196" rx="20" ry="30" transform="rotate(-38 262 196)" fill="url(#hbd)"/>
+    <ellipse cx="256" cy="180" rx="7" ry="4" transform="rotate(-38 256 180)" fill="#FFF5B0" opacity=".7" filter="url(#hb2)"/>
+    <!-- body -->
+    <path d="M150 46C226 46 268 104 268 178C268 254 224 304 150 304C76 304 32 254 32 178C32 104 74 46 150 46Z" fill="url(#hb)"/>
+    <g clip-path="url(#hclip)">
+      <!-- core shadow / AO -->
+      <ellipse cx="214" cy="284" rx="130" ry="82" fill="#B4470A" opacity=".5" filter="url(#hb14)"/><ellipse cx="34" cy="236" rx="26" ry="80" fill="#C2520A" opacity=".32" filter="url(#hb14)"/>
+      <ellipse cx="150" cy="128" rx="80" ry="18" fill="#D9700C" opacity=".35" filter="url(#hb6)"/>
+      <!-- rim light picks up environment -->
+      <path d="M262 150C272 210 248 278 170 300" fill="none" stroke="var(--rim,#9FD3FF)" stroke-width="10" stroke-linecap="round" opacity=".85" filter="url(#hb6)"/>
+      <path d="M40 220C52 262 84 292 120 300" fill="none" stroke="var(--rim2,#FF9EC9)" stroke-width="8" stroke-linecap="round" opacity=".55" filter="url(#hb6)"/>
+      <!-- grain (clay) -->
+      <rect x="20" y="40" width="260" height="270" filter="url(#grain)" opacity=".22" style="mix-blend-mode:soft-light"/>
+      <path d="M44 196C40 140 70 84 128 62" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55" filter="url(#hb2)"/>
+    </g>
+    <!-- belly specular -->
+    <ellipse cx="88" cy="150" rx="26" ry="15" transform="rotate(-38 88 150)" fill="#fff" opacity=".55" filter="url(#hb6)"/>
+    <ellipse cx="80" cy="146" rx="7" ry="4" transform="rotate(-38 80 146)" fill="#fff" opacity=".9" filter="url(#hb2)"/>
+    <!-- cheeks -->
+    <ellipse cx="84" cy="182" rx="20" ry="11" fill="#FF5C8A" opacity=".45" filter="url(#hb6)"/>
+    <ellipse cx="220" cy="176" rx="20" ry="11" fill="#FF5C8A" opacity=".45" filter="url(#hb6)"/>
+    <!-- eye sockets (bumps) -->
+    <circle cx="110" cy="86" r="38.5" fill="url(#hb)"/>
+    <circle cx="192" cy="82" r="40.5" fill="url(#hb)"/>
+    <ellipse cx="94" cy="60" rx="14" ry="7" transform="rotate(-30 94 60)" fill="#fff" opacity=".6" filter="url(#hb2)"/>
+    <ellipse cx="174" cy="54" rx="14" ry="7" transform="rotate(-25 174 54)" fill="#fff" opacity=".55" filter="url(#hb2)"/>
+    <!-- eyeballs -->
+    <circle cx="110" cy="84" r="33" fill="url(#heye)"/>
+    <circle cx="192" cy="80" r="35" fill="url(#heye)"/>
+    <g clip-path="url(#eyeL)">
+      <circle cx="120" cy="90" r="15" fill="url(#hpup)"/>
+      <circle cx="125" cy="84" r="4.5" fill="#fff"/>
+      <circle cx="115" cy="96" r="1.8" fill="#fff" opacity=".7"/>
+      <!-- sleepy lid -->
+      <rect x="70" y="40" width="80" height="30" fill="url(#hbd)"/>
+      <path d="M76 70H146" stroke="#B85406" stroke-width="3" opacity=".55"/>
+      <ellipse cx="110" cy="102" rx="26" ry="8" fill="#9C8FA6" opacity=".25" filter="url(#hb2)"/>
+    </g>
+    <g clip-path="url(#eyeR)">
+      <circle cx="203" cy="86" r="16" fill="url(#hpup)"/>
+      <circle cx="208" cy="80" r="5" fill="#fff"/>
+      <circle cx="198" cy="93" r="2" fill="#fff" opacity=".7"/>
+      <rect x="150" y="34" width="90" height="31" fill="url(#hbd)"/>
+      <path d="M156 65H230" stroke="#B85406" stroke-width="3" opacity=".55"/>
+      <ellipse cx="192" cy="100" rx="28" ry="8" fill="#9C8FA6" opacity=".25" filter="url(#hb2)"/>
+    </g>
+    <!-- mouth -->
+    <path d="M112 170Q152 178 194 166Q184 214 152 216Q120 214 112 170Z" fill="url(#hmouth)"/>
+    <clipPath id="mclip"><path d="M112 170Q152 178 194 166Q184 214 152 216Q120 214 112 170Z"/></clipPath>
+    <g clip-path="url(#mclip)">
+      <ellipse cx="158" cy="214" rx="26" ry="16" fill="#FF6B95"/>
+      <ellipse cx="152" cy="206" rx="9" ry="3" fill="#FFC2D4" opacity=".8"/>
+      <rect x="126" y="166" width="14" height="10" rx="3" fill="#fff"/>
+      <rect x="164" y="164" width="14" height="10" rx="3" fill="#fff"/>
+    </g>
+    <path d="M110 168Q152 178 196 164" fill="none" stroke="#B4560A" stroke-width="3.5" stroke-linecap="round" opacity=".7"/>
+    <!-- cord + key fob -->
+    <path d="M56 226Q150 274 246 218" fill="none" stroke="#5B3BE0" stroke-width="5" stroke-linecap="round"/>
+    <path d="M56 224Q150 270 246 216" fill="none" stroke="#B9A6FF" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+    <g transform="rotate(10 172 252)">
+      <path d="M172 244C150 244 146 256 148 274C150 294 160 302 172 302C184 302 194 294 196 274C198 256 194 244 172 244Z" fill="url(#hfob)"/>
+      <circle cx="172" cy="254" r="4" fill="#7A1838" opacity=".7"/>
+      <path d="M158 262C156 270 156 280 160 288" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".55" fill="none"/>
+      <text x="172" y="285" text-anchor="middle" font-family="Unbounded,Arial Black,sans-serif" font-weight="900" font-size="14" fill="#fff" letter-spacing="-.5">404</text>
+    </g>
+    <!-- stickers -->
+    <g transform="rotate(-14 70 250)" filter="url(#stk)">
+      <circle cx="70" cy="250" r="19" fill="#fff"/>
+      <circle cx="70" cy="250" r="15" fill="#3D5BFF"/>
+      <circle cx="65" cy="246" r="2" fill="#fff"/><circle cx="75" cy="246" r="2" fill="#fff"/>
+      <path d="M63 253Q70 260 77 253" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="63" cy="240" rx="7" ry="3" fill="#fff" opacity=".5"/>
+    </g>
+    <g transform="rotate(16 232 236)" filter="url(#stk)">
+      <path d="M232 220L236.5 230.5L247.5 231.5L239 238.5L241.5 249.5L232 243.5L222.5 249.5L225 238.5L216.5 231.5L227.5 230.5Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M232 222L236 231.5L246 232.3L238.4 238.8L240.6 248.5L232 243L223.4 248.5L225.6 238.8L218 232.3L228 231.5Z" fill="#FF4FA3" stroke="#FF4FA3" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+  </symbol>
+
+  <!-- ========== KIT: glossy objects ========== -->
+  <radialGradient id="gViolet" cx=".32" cy=".25" r=".9"><stop offset="0" stop-color="#D9CCFF"/><stop offset=".35" stop-color="#9C7CFF"/><stop offset=".8" stop-color="#6436F2"/><stop offset="1" stop-color="#4A1FCC"/></radialGradient>
+  <radialGradient id="gPink" cx=".32" cy=".25" r=".9"><stop offset="0" stop-color="#FFE0EE"/><stop offset=".35" stop-color="#FF8CC0"/><stop offset=".85" stop-color="#F03C8C"/><stop offset="1" stop-color="#C21A6A"/></radialGradient>
+  <radialGradient id="gGold" cx=".32" cy=".25" r=".9"><stop offset="0" stop-color="#FFFBD6"/><stop offset=".35" stop-color="#FFD84A"/><stop offset=".85" stop-color="#FF9F1A"/><stop offset="1" stop-color="#E07000"/></radialGradient>
+  <radialGradient id="gBlue" cx=".32" cy=".25" r=".9"><stop offset="0" stop-color="#E2ECFF"/><stop offset=".35" stop-color="#7FA2FF"/><stop offset=".85" stop-color="#2F55F0"/><stop offset="1" stop-color="#1B36C2"/></radialGradient>
+  <radialGradient id="gCoral" cx=".32" cy=".25" r=".9"><stop offset="0" stop-color="#FFE3DA"/><stop offset=".35" stop-color="#FF8A6E"/><stop offset=".85" stop-color="#F2473A"/><stop offset="1" stop-color="#C42A22"/></radialGradient>
+  <linearGradient id="gPearl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".3" stop-color="#E9E2FF"/><stop offset=".55" stop-color="#FFD9EC"/><stop offset=".8" stop-color="#D3F2FF"/><stop offset="1" stop-color="#C6B8FF"/></linearGradient>
+  <linearGradient id="gPearlD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D8CCFF"/><stop offset=".5" stop-color="#B9A4F5"/><stop offset="1" stop-color="#8C74E0"/></linearGradient>
+  <linearGradient id="gLight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6C9"/><stop offset=".6" stop-color="#FFC36B"/><stop offset="1" stop-color="#FF7A45"/></linearGradient>
+  <linearGradient id="gSideV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4A1FCC"/><stop offset=".4" stop-color="#7B55FF"/><stop offset="1" stop-color="#3A15A8"/></linearGradient>
+  <linearGradient id="gSideC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B8261E"/><stop offset=".4" stop-color="#FF6A52"/><stop offset="1" stop-color="#A3201A"/></linearGradient>
+  <linearGradient id="gSideB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1A33B8"/><stop offset=".4" stop-color="#5A80FF"/><stop offset="1" stop-color="#16289A"/></linearGradient>
+  <filter id="kb2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="kb5" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+
+  <!-- puffy star -->
+  <symbol id="k-star" viewBox="0 0 100 100" overflow="visible">
+    <ellipse cx="50" cy="94" rx="30" ry="4" fill="#2a0a40" opacity=".22" filter="url(#kb2)"/>
+    <path d="M50 16L60 40.2L86.1 42.3L66.2 59.3L72.3 84.7L50 71L27.7 84.7L33.8 59.3L13.9 42.3L40 40.2Z" fill="url(#gGold)" stroke="url(#gGold)" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M50 30L56 44L70 46" fill="none" stroke="#fff" stroke-width="2" opacity="0"/>
+    <ellipse cx="38" cy="36" rx="9" ry="5" transform="rotate(-30 38 36)" fill="#fff" opacity=".85" filter="url(#kb2)"/>
+    <ellipse cx="66" cy="78" rx="10" ry="4" transform="rotate(30 66 78)" fill="#C24A00" opacity=".35" filter="url(#kb2)"/>
+  </symbol>
+  <symbol id="k-star-pink" viewBox="0 0 100 100" overflow="visible">
+    <path d="M50 16L60 40.2L86.1 42.3L66.2 59.3L72.3 84.7L50 71L27.7 84.7L33.8 59.3L13.9 42.3L40 40.2Z" fill="url(#gPink)" stroke="url(#gPink)" stroke-width="12" stroke-linejoin="round"/>
+    <ellipse cx="38" cy="36" rx="9" ry="5" transform="rotate(-30 38 36)" fill="#fff" opacity=".85" filter="url(#kb2)"/>
+  </symbol>
+
+  <!-- game chips (pucks) -->
+  <symbol id="k-chip-c" viewBox="0 0 100 100" overflow="visible">
+    <ellipse cx="50" cy="78" rx="38" ry="8" fill="#2a0a40" opacity=".25" filter="url(#kb2)"/>
+    <path d="M14 46V60A36 14 0 0 0 86 60V46Z" fill="url(#gSideC)"/>
+    <ellipse cx="50" cy="46" rx="36" ry="14" fill="url(#gCoral)"/>
+    <ellipse cx="50" cy="46" rx="22" ry="8" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
+    <ellipse cx="36" cy="41" rx="10" ry="3.5" fill="#fff" opacity=".85" filter="url(#kb2)"/>
+  </symbol>
+  <symbol id="k-chip-b" viewBox="0 0 100 100" overflow="visible">
+    <ellipse cx="50" cy="78" rx="38" ry="8" fill="#2a0a40" opacity=".25" filter="url(#kb2)"/>
+    <path d="M14 46V60A36 14 0 0 0 86 60V46Z" fill="url(#gSideB)"/>
+    <ellipse cx="50" cy="46" rx="36" ry="14" fill="url(#gBlue)"/>
+    <ellipse cx="50" cy="46" rx="22" ry="8" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
+    <ellipse cx="36" cy="41" rx="10" ry="3.5" fill="#fff" opacity=".85" filter="url(#kb2)"/>
+  </symbol>
+
+  <!-- wall block (capsule bar) -->
+  <symbol id="k-wall" viewBox="0 0 100 40" overflow="visible">
+    <rect x="4" y="12" width="92" height="22" rx="11" fill="#3A15A8"/>
+    <rect x="4" y="6" width="92" height="22" rx="11" fill="url(#gViolet)"/>
+    <rect x="14" y="10" width="44" height="5" rx="2.5" fill="#fff" opacity=".7" filter="url(#kb2)"/>
+  </symbol>
+
+  <!-- glossy cube -->
+  <symbol id="k-cube" viewBox="0 0 100 100" overflow="visible">
+    <g stroke-linejoin="round" stroke-width="7">
+      <path d="M20 36L50 52L50 86L20 70Z" fill="#D9D2F2" stroke="#D9D2F2"/>
+      <path d="M50 52L80 36L80 70L50 86Z" fill="#B7ABE6" stroke="#B7ABE6"/>
+      <path d="M50 20L80 36L50 52L20 36Z" fill="#FFFFFF" stroke="#FFFFFF"/>
+    </g>
+    <circle cx="50" cy="36" r="5" fill="#7B55FF"/>
+    <circle cx="35" cy="60" r="4" fill="#7B55FF"/><circle cx="66" cy="54" r="4" fill="#5A3AD6"/><circle cx="66" cy="68" r="4" fill="#5A3AD6"/>
+    <ellipse cx="44" cy="30" rx="10" ry="3" fill="#fff" filter="url(#kb2)"/>
+  </symbol>
+
+  <!-- door ajar with warm light -->
+  <symbol id="k-door" viewBox="0 0 100 110" overflow="visible">
+    <ellipse cx="62" cy="104" rx="40" ry="6" fill="#FFB35C" opacity=".55" filter="url(#kb5)"/>
+    <rect x="30" y="8" width="56" height="92" rx="9" fill="#2B1466"/>
+    <rect x="35" y="13" width="46" height="87" rx="6" fill="url(#gLight)"/>
+    <path d="M60 100L96 108L96 30L60 13Z" fill="#FFD98A" opacity=".35" filter="url(#kb5)"/>
+    <path d="M35 13L12 6Q8 6 8 10V102Q8 106 12 106L35 100Z" fill="url(#gViolet)" stroke="url(#gViolet)" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M12 14V98" stroke="#fff" stroke-width="2.5" opacity=".45" filter="url(#kb2)"/>
+    <circle cx="28" cy="58" r="3.6" fill="url(#gGold)"/>
+    <rect x="13" y="26" width="16" height="9" rx="2" fill="#fff" opacity=".9" transform="skewY(-12)" transform-origin="21 30"/>
+    <text x="21" y="33" text-anchor="middle" font-family="Unbounded,Arial Black,sans-serif" font-weight="900" font-size="6" fill="#4A1FCC" transform="skewY(-12)" transform-origin="21 30">404</text>
+  </symbol>
+
+  <!-- mini board for «Как играть» -->
+  <symbol id="k-board" viewBox="0 0 100 100" overflow="visible">
+    <g transform="translate(50 52) scale(1 .62) rotate(45)">
+      <rect x="-38" y="-38" width="76" height="76" rx="10" fill="#B7ABE6" transform="translate(4 8)"/>
+      <rect x="-38" y="-38" width="76" height="76" rx="10" fill="url(#gPearl)"/>
+      <g fill="#fff" opacity=".9">
+        <rect x="-32" y="-32" width="14" height="14" rx="3"/><rect x="-16" y="-32" width="14" height="14" rx="3"/><rect x="0" y="-32" width="14" height="14" rx="3"/><rect x="16" y="-32" width="14" height="14" rx="3"/>
+        <rect x="-32" y="-16" width="14" height="14" rx="3"/><rect x="-16" y="-16" width="14" height="14" rx="3"/><rect x="0" y="-16" width="14" height="14" rx="3"/><rect x="16" y="-16" width="14" height="14" rx="3"/>
+        <rect x="-32" y="0" width="14" height="14" rx="3"/><rect x="-16" y="0" width="14" height="14" rx="3"/><rect x="0" y="0" width="14" height="14" rx="3"/><rect x="16" y="0" width="14" height="14" rx="3"/>
+        <rect x="-32" y="16" width="14" height="14" rx="3"/><rect x="-16" y="16" width="14" height="14" rx="3"/><rect x="0" y="16" width="14" height="14" rx="3"/><rect x="16" y="16" width="14" height="14" rx="3"/>
+      </g>
+      <rect x="-33" y="-2.5" width="30" height="5" rx="2.5" fill="#6436F2"/>
+      <rect x="-2.5" y="-2" width="5" height="32" rx="2.5" fill="#F03C8C"/>
+    </g>
+    <use href="#k-chip-c" x="52" y="14" width="26" height="26"/>
+    <use href="#k-chip-b" x="20" y="44" width="26" height="26"/>
+  </symbol>
+
+  <!-- trophy medal for achievements -->
+  <symbol id="k-medal" viewBox="0 0 100 110" overflow="visible">
+    <path d="M34 4H50L58 40H42Z" fill="#F03C8C"/><path d="M66 4H50L42 40H58Z" fill="#6436F2"/>
+    <circle cx="50" cy="66" r="32" fill="#E07000"/>
+    <circle cx="50" cy="63" r="32" fill="url(#gGold)"/>
+    <circle cx="50" cy="63" r="22" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2.5"/>
+    <text x="50" y="72" text-anchor="middle" font-family="Unbounded,Arial Black,sans-serif" font-weight="900" font-size="22" fill="#B85406" opacity=".8">1</text>
+    <ellipse cx="36" cy="46" rx="10" ry="5" transform="rotate(-35 36 46)" fill="#fff" opacity=".85" filter="url(#kb2)"/>
+  </symbol>
+
+  <!-- fuzzy smiley ball (sticker) -->
+  <symbol id="k-smile" viewBox="0 0 100 100" overflow="visible">
+    <circle cx="50" cy="50" r="44" fill="url(#gGold)"/>
+    <circle cx="36" cy="42" r="5" fill="#2A1200"/><circle cx="64" cy="42" r="5" fill="#2A1200"/>
+    <path d="M30 58Q50 80 70 58" fill="none" stroke="#2A1200" stroke-width="5" stroke-linecap="round"/>
+    <clipPath id="smc"><circle cx="50" cy="50" r="44"/></clipPath><rect x="6" y="6" width="88" height="88" clip-path="url(#smc)" filter="url(#grain)" opacity=".22" style="mix-blend-mode:overlay"/>
+    <ellipse cx="34" cy="22" rx="14" ry="6" transform="rotate(-25 34 22)" fill="#fff" opacity=".7" filter="url(#kb2)"/>
+  </symbol>
+
+  <!-- UI icons -->
+  <symbol id="i-gear" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="7.6" fill="none" stroke="currentColor" stroke-width="3.6" stroke-dasharray="3.1 2.87"/>
+    <circle cx="12" cy="12" r="6.2" fill="none" stroke="currentColor" stroke-width="2.4"/>
+    <circle cx="12" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12H19M13 6L19 12L13 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-dbl" viewBox="0 0 24 24"><path d="M6 7L11 12L6 17M13 7L18 12L13 17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs>
+</svg>
+
+<div class="screen">
+  <div class="top">
+    <div class="logo"><i>404</i><div>ROOM 404<small>квартира, где стены ходят</small></div></div>
+    <button class="glass" aria-label="Настройки"><svg><use href="#i-gear"/></svg></button>
+  </div>
+  <h1>комната<span class="r">404</span></h1>
+
+  <div class="sub">две фишки, двадцать стен<span>Доберись до другого края раньше соперника</span></div>
+
+  <div class="halo"></div>
+  <!-- floating glossy objects -->
+  <svg class="obj" style="left:-18px;top:300px;width:96px;height:96px;transform:rotate(-14deg)" viewBox="0 0 100 100"><use href="#k-chip-c"/></svg>
+  <svg class="obj" style="left:22px;top:420px;width:110px;height:44px;transform:rotate(28deg)" viewBox="0 0 100 40"><use href="#k-wall"/></svg>
+  <svg class="obj" style="left:300px;top:404px;width:84px;height:84px;transform:rotate(16deg)" viewBox="0 0 100 100"><use href="#k-cube"/></svg>
+  <svg class="obj" style="left:316px;top:212px;width:56px;height:56px;transform:rotate(18deg)" viewBox="0 0 100 100"><use href="#k-star"/></svg>
+  <svg class="obj" style="left:64px;top:250px;width:40px;height:40px;transform:rotate(-20deg);filter:blur(1px)" viewBox="0 0 100 100"><use href="#k-star-pink"/></svg>
+  
+  <div class="ring"></div>
+  <svg class="hero" viewBox="0 0 300 330"><use href="#hero"/></svg>
+
+  <section class="sheet">
+    <div class="row"><b>Куда пойдём?</b></div>
+    <div class="grid">
+      <div class="card c1">Персонажи<small>3 жильца</small>
+        <svg style="right:-4px;top:-14px;width:70px;height:78px" viewBox="0 0 300 330"><use href="#hero"/></svg></div>
+      <div class="card c2">Комнаты<small>3 открыто</small>
+        <svg style="right:-2px;top:-26px;width:76px;height:84px" viewBox="0 0 100 110"><use href="#k-door"/></svg></div>
+      <div class="card c3">Достижения<small>7 из 24</small>
+        <svg style="right:2px;top:-16px;width:60px;height:68px;transform:rotate(10deg)" viewBox="0 0 100 110"><use href="#k-medal"/></svg></div>
+      <div class="card c4">Как играть<small>1 минута</small>
+        <svg style="right:-6px;top:-18px;width:82px;height:82px" viewBox="0 0 100 100"><use href="#k-board"/></svg></div>
+    </div>
+    <button class="cta">Играть<small>против бота</small><span class="ar"><svg><use href="#i-arrow"/></svg></span></button>
+  </section>
+</div>
+</body></html>

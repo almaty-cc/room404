@@ -1,0 +1,2002 @@
+{
+ "screens": {
+  "320x568": {
+   "menu": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 8
+   },
+   "settings-menu": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "mode": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "difficulty": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "chars": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "rooms": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "achievements": {
+    "hScroll": 0,
+    "small": [
+     "ach-tab-badges 131x38",
+     "ach-tab-stats 131x38"
+    ],
+    "clipped": [
+     "badge-fast-finish [25,471,110,571]",
+     "badge-detour [118,471,202,571]",
+     "badge-win-streak [210,471,295,571]",
+     "badge-bot-match [25,579,110,680]",
+     "badge-daily-challenge [118,579,202,680]",
+     "badge-room-collection [210,579,295,680]"
+    ],
+    "covered": [],
+    "truncated": [
+     "Гроссмейстер 81>77"
+    ],
+    "cells": null,
+    "n": 15
+   },
+   "stats": {
+    "hScroll": 0,
+    "small": [
+     "ach-tab-badges 131x38",
+     "ach-tab-stats 131x38"
+    ],
+    "clipped": [
+     "stats-mode-hard [289,149,382,189]"
+    ],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "tutorial": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 23.2px",
+    "n": 85
+   },
+   "game-pvp": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 26.8px",
+    "n": 86
+   },
+   "game-wall": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [
+     "cell-0-0 <- wall-slot",
+     "cell-1-0 <- wall-slot",
+     "cell-2-0 <- wall-slot",
+     "cell-3-0 <- wall-slot",
+     "cell-4-0 <- wall-slot",
+     "cell-5-0 <- wall-slot",
+     "cell-6-0 <- wall-slot",
+     "cell-7-0 <- wall-slot",
+     "cell-8-0 <- wall-slot",
+     "cell-0-1 <- wall-slot",
+     "cell-1-1 <- wall-slot",
+     "cell-2-1 <- wall-slot",
+     "cell-3-1 <- wall-slot",
+     "cell-4-1 <- wall-slot",
+     "cell-5-1 <- wall-slot",
+     "cell-6-1 <- wall-slot",
+     "cell-7-1 <- wall-slot",
+     "cell-8-1 <- wall-slot",
+     "cell-0-2 <- wall-slot",
+     "cell-1-2 <- wall-slot",
+     "cell-2-2 <- wall-slot",
+     "cell-3-2 <- wall-slot",
+     "cell-4-2 <- wall-slot",
+     "cell-5-2 <- wall-slot",
+     "cell-6-2 <- wall-slot",
+     "cell-7-2 <- wall-slot",
+     "cell-8-2 <- wall-slot",
+     "cell-0-3 <- wall-slot",
+     "cell-1-3 <- wall-slot",
+     "cell-2-3 <- wall-slot",
+     "cell-3-3 <- wall-slot",
+     "cell-4-3 <- wall-slot",
+     "cell-5-3 <- wall-slot",
+     "cell-6-3 <- wall-slot",
+     "cell-7-3 <- wall-slot",
+     "cell-8-3 <- wall-slot",
+     "cell-0-4 <- wall-slot",
+     "cell-1-4 <- wall-slot",
+     "cell-2-4 <- wall-slot",
+     "cell-3-4 <- wall-slot",
+     "cell-4-4 <- wall-slot",
+     "cell-5-4 <- wall-slot",
+     "cell-6-4 <- wall-slot",
+     "cell-7-4 <- wall-slot",
+     "cell-8-4 <- wall-slot",
+     "cell-0-5 <- wall-slot",
+     "cell-1-5 <- wall-slot",
+     "cell-2-5 <- wall-slot",
+     "cell-3-5 <- wall-slot",
+     "cell-4-5 <- wall-slot",
+     "cell-5-5 <- wall-slot",
+     "cell-6-5 <- wall-slot",
+     "cell-7-5 <- wall-slot",
+     "cell-8-5 <- wall-slot",
+     "cell-0-6 <- wall-slot",
+     "cell-1-6 <- wall-slot",
+     "cell-2-6 <- wall-slot",
+     "cell-3-6 <- wall-slot",
+     "cell-4-6 <- wall-slot",
+     "cell-5-6 <- wall-slot",
+     "cell-6-6 <- wall-slot",
+     "cell-7-6 <- wall-slot",
+     "cell-8-6 <- wall-slot",
+     "cell-0-7 <- wall-slot",
+     "cell-1-7 <- wall-slot",
+     "cell-2-7 <- wall-slot",
+     "cell-3-7 <- wall-slot",
+     "cell-4-7 <- wall-slot",
+     "cell-5-7 <- wall-slot",
+     "cell-6-7 <- wall-slot",
+     "cell-7-7 <- wall-slot",
+     "cell-8-7 <- wall-slot",
+     "cell-0-8 <- wall-slot",
+     "cell-1-8 <- wall-slot",
+     "cell-2-8 <- wall-slot",
+     "cell-3-8 <- wall-slot",
+     "cell-4-8 <- wall-slot",
+     "cell-5-8 <- wall-slot",
+     "cell-6-8 <- wall-slot",
+     "cell-7-8 <- wall-slot",
+     "cell-8-8 <- wall-slot"
+    ],
+    "truncated": [],
+    "cells": "81 cells, 26.8px",
+    "n": 86
+   },
+   "settings-game": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "pause": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 3
+   },
+   "exit-confirm": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 2
+   },
+   "menu-continue": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 9
+   },
+   "resumeOk": true,
+   "result": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 2
+   },
+   "game-bot": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 26.8px",
+    "n": 86
+   },
+   "botUnstartedExitAsks": 0,
+   "game-daily": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 26.8px",
+    "n": 86
+   },
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/logo.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-characters.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-rooms.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-achievements.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-how-to-play.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-avatar.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  },
+  "320x690": {
+   "menu": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 8
+   },
+   "settings-menu": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "mode": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "difficulty": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "chars": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "rooms": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "achievements": {
+    "hScroll": 0,
+    "small": [
+     "ach-tab-badges 131x38",
+     "ach-tab-stats 131x38"
+    ],
+    "clipped": [],
+    "covered": [],
+    "truncated": [
+     "Гроссмейстер 81>77"
+    ],
+    "cells": null,
+    "n": 15
+   },
+   "stats": {
+    "hScroll": 0,
+    "small": [
+     "ach-tab-badges 131x38",
+     "ach-tab-stats 131x38"
+    ],
+    "clipped": [
+     "stats-mode-hard [289,154,382,194]"
+    ],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "tutorial": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 29.0px",
+    "n": 85
+   },
+   "game-pvp": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 29.0px",
+    "n": 86
+   },
+   "game-wall": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [
+     "cell-0-0 <- wall-slot",
+     "cell-1-0 <- wall-slot",
+     "cell-2-0 <- wall-slot",
+     "cell-3-0 <- wall-slot",
+     "cell-4-0 <- wall-slot",
+     "cell-5-0 <- wall-slot",
+     "cell-6-0 <- wall-slot",
+     "cell-7-0 <- wall-slot",
+     "cell-8-0 <- wall-slot",
+     "cell-0-1 <- wall-slot",
+     "cell-1-1 <- wall-slot",
+     "cell-2-1 <- wall-slot",
+     "cell-3-1 <- wall-slot",
+     "cell-4-1 <- wall-slot",
+     "cell-5-1 <- wall-slot",
+     "cell-6-1 <- wall-slot",
+     "cell-7-1 <- wall-slot",
+     "cell-8-1 <- wall-slot",
+     "cell-0-2 <- wall-slot",
+     "cell-1-2 <- wall-slot",
+     "cell-2-2 <- wall-slot",
+     "cell-3-2 <- wall-slot",
+     "cell-4-2 <- wall-slot",
+     "cell-5-2 <- wall-slot",
+     "cell-6-2 <- wall-slot",
+     "cell-7-2 <- wall-slot",
+     "cell-8-2 <- wall-slot",
+     "cell-0-3 <- wall-slot",
+     "cell-1-3 <- wall-slot",
+     "cell-2-3 <- wall-slot",
+     "cell-3-3 <- wall-slot",
+     "cell-4-3 <- wall-slot",
+     "cell-5-3 <- wall-slot",
+     "cell-6-3 <- wall-slot",
+     "cell-7-3 <- wall-slot",
+     "cell-8-3 <- wall-slot",
+     "cell-0-4 <- wall-slot",
+     "cell-1-4 <- wall-slot",
+     "cell-2-4 <- wall-slot",
+     "cell-3-4 <- wall-slot",
+     "cell-4-4 <- wall-slot",
+     "cell-5-4 <- wall-slot",
+     "cell-6-4 <- wall-slot",
+     "cell-7-4 <- wall-slot",
+     "cell-8-4 <- wall-slot",
+     "cell-0-5 <- wall-slot",
+     "cell-1-5 <- wall-slot",
+     "cell-2-5 <- wall-slot",
+     "cell-3-5 <- wall-slot",
+     "cell-4-5 <- wall-slot",
+     "cell-5-5 <- wall-slot",
+     "cell-6-5 <- wall-slot",
+     "cell-7-5 <- wall-slot",
+     "cell-8-5 <- wall-slot",
+     "cell-0-6 <- wall-slot",
+     "cell-1-6 <- wall-slot",
+     "cell-2-6 <- wall-slot",
+     "cell-3-6 <- wall-slot",
+     "cell-4-6 <- wall-slot",
+     "cell-5-6 <- wall-slot",
+     "cell-6-6 <- wall-slot",
+     "cell-7-6 <- wall-slot",
+     "cell-8-6 <- wall-slot",
+     "cell-0-7 <- wall-slot",
+     "cell-1-7 <- wall-slot",
+     "cell-2-7 <- wall-slot",
+     "cell-3-7 <- wall-slot",
+     "cell-4-7 <- wall-slot",
+     "cell-5-7 <- wall-slot",
+     "cell-6-7 <- wall-slot",
+     "cell-7-7 <- wall-slot",
+     "cell-8-7 <- wall-slot",
+     "cell-0-8 <- wall-slot",
+     "cell-1-8 <- wall-slot",
+     "cell-2-8 <- wall-slot",
+     "cell-3-8 <- wall-slot",
+     "cell-4-8 <- wall-slot",
+     "cell-5-8 <- wall-slot",
+     "cell-6-8 <- wall-slot",
+     "cell-7-8 <- wall-slot",
+     "cell-8-8 <- wall-slot"
+    ],
+    "truncated": [],
+    "cells": "81 cells, 29.0px",
+    "n": 86
+   },
+   "settings-game": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "pause": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 3
+   },
+   "exit-confirm": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 2
+   },
+   "menu-continue": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 9
+   },
+   "resumeOk": true,
+   "result": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 2
+   },
+   "game-bot": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 29.0px",
+    "n": 86
+   },
+   "botUnstartedExitAsks": 0,
+   "game-daily": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 29.0px",
+    "n": 86
+   },
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/logo.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-characters.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-rooms.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-achievements.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-how-to-play.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-avatar.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  },
+  "360x640": {
+   "menu": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 8
+   },
+   "settings-menu": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "mode": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "difficulty": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "chars": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "rooms": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "achievements": {
+    "hScroll": 0,
+    "small": [
+     "ach-tab-badges 151x38",
+     "ach-tab-stats 151x38"
+    ],
+    "clipped": [
+     "badge-bot-match [25,572,123,679]",
+     "badge-daily-challenge [131,572,229,679]",
+     "badge-room-collection [237,572,335,679]"
+    ],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 15
+   },
+   "stats": {
+    "hScroll": 0,
+    "small": [
+     "ach-tab-badges 151x38",
+     "ach-tab-stats 151x38"
+    ],
+    "clipped": [
+     "stats-mode-hard [289,150,382,190]"
+    ],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "tutorial": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 29.6px",
+    "n": 85
+   },
+   "game-pvp": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 32.8px",
+    "n": 86
+   },
+   "game-wall": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [
+     "cell-0-0 <- wall-slot",
+     "cell-1-0 <- wall-slot",
+     "cell-2-0 <- wall-slot",
+     "cell-3-0 <- wall-slot",
+     "cell-4-0 <- wall-slot",
+     "cell-5-0 <- wall-slot",
+     "cell-6-0 <- wall-slot",
+     "cell-7-0 <- wall-slot",
+     "cell-8-0 <- wall-slot",
+     "cell-0-1 <- wall-slot",
+     "cell-1-1 <- wall-slot",
+     "cell-2-1 <- wall-slot",
+     "cell-3-1 <- wall-slot",
+     "cell-4-1 <- wall-slot",
+     "cell-5-1 <- wall-slot",
+     "cell-6-1 <- wall-slot",
+     "cell-7-1 <- wall-slot",
+     "cell-8-1 <- wall-slot",
+     "cell-0-2 <- wall-slot",
+     "cell-1-2 <- wall-slot",
+     "cell-2-2 <- wall-slot",
+     "cell-3-2 <- wall-slot",
+     "cell-4-2 <- wall-slot",
+     "cell-5-2 <- wall-slot",
+     "cell-6-2 <- wall-slot",
+     "cell-7-2 <- wall-slot",
+     "cell-8-2 <- wall-slot",
+     "cell-0-3 <- wall-slot",
+     "cell-1-3 <- wall-slot",
+     "cell-2-3 <- wall-slot",
+     "cell-3-3 <- wall-slot",
+     "cell-4-3 <- wall-slot",
+     "cell-5-3 <- wall-slot",
+     "cell-6-3 <- wall-slot",
+     "cell-7-3 <- wall-slot",
+     "cell-8-3 <- wall-slot",
+     "cell-0-4 <- wall-slot",
+     "cell-1-4 <- wall-slot",
+     "cell-2-4 <- wall-slot",
+     "cell-3-4 <- wall-slot",
+     "cell-4-4 <- wall-slot",
+     "cell-5-4 <- wall-slot",
+     "cell-6-4 <- wall-slot",
+     "cell-7-4 <- wall-slot",
+     "cell-8-4 <- wall-slot",
+     "cell-0-5 <- wall-slot",
+     "cell-1-5 <- wall-slot",
+     "cell-2-5 <- wall-slot",
+     "cell-3-5 <- wall-slot",
+     "cell-4-5 <- wall-slot",
+     "cell-5-5 <- wall-slot",
+     "cell-6-5 <- wall-slot",
+     "cell-7-5 <- wall-slot",
+     "cell-8-5 <- wall-slot",
+     "cell-0-6 <- wall-slot",
+     "cell-1-6 <- wall-slot",
+     "cell-2-6 <- wall-slot",
+     "cell-3-6 <- wall-slot",
+     "cell-4-6 <- wall-slot",
+     "cell-5-6 <- wall-slot",
+     "cell-6-6 <- wall-slot",
+     "cell-7-6 <- wall-slot",
+     "cell-8-6 <- wall-slot",
+     "cell-0-7 <- wall-slot",
+     "cell-1-7 <- wall-slot",
+     "cell-2-7 <- wall-slot",
+     "cell-3-7 <- wall-slot",
+     "cell-4-7 <- wall-slot",
+     "cell-5-7 <- wall-slot",
+     "cell-6-7 <- wall-slot",
+     "cell-7-7 <- wall-slot",
+     "cell-8-7 <- wall-slot",
+     "cell-0-8 <- wall-slot",
+     "cell-1-8 <- wall-slot",
+     "cell-2-8 <- wall-slot",
+     "cell-3-8 <- wall-slot",
+     "cell-4-8 <- wall-slot",
+     "cell-5-8 <- wall-slot",
+     "cell-6-8 <- wall-slot",
+     "cell-7-8 <- wall-slot",
+     "cell-8-8 <- wall-slot"
+    ],
+    "truncated": [],
+    "cells": "81 cells, 32.8px",
+    "n": 86
+   },
+   "settings-game": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "pause": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 3
+   },
+   "exit-confirm": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 2
+   },
+   "menu-continue": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 9
+   },
+   "resumeOk": true,
+   "result": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 2
+   },
+   "game-bot": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 32.8px",
+    "n": 86
+   },
+   "botUnstartedExitAsks": 0,
+   "game-daily": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 32.8px",
+    "n": 86
+   },
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  },
+  "390x844": {
+   "menu": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 8
+   },
+   "settings-menu": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "mode": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "difficulty": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "chars": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "rooms": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "achievements": {
+    "hScroll": 0,
+    "small": [
+     "ach-tab-badges 166x38",
+     "ach-tab-stats 166x38"
+    ],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 15
+   },
+   "stats": {
+    "hScroll": 0,
+    "small": [
+     "ach-tab-badges 166x38",
+     "ach-tab-stats 166x38"
+    ],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "tutorial": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 36.1px",
+    "n": 85
+   },
+   "game-pvp": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 36.1px",
+    "n": 86
+   },
+   "game-wall": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [
+     "cell-0-0 <- wall-slot",
+     "cell-1-0 <- wall-slot",
+     "cell-2-0 <- wall-slot",
+     "cell-3-0 <- wall-slot",
+     "cell-4-0 <- wall-slot",
+     "cell-5-0 <- wall-slot",
+     "cell-6-0 <- wall-slot",
+     "cell-7-0 <- wall-slot",
+     "cell-8-0 <- wall-slot",
+     "cell-0-1 <- wall-slot",
+     "cell-1-1 <- wall-slot",
+     "cell-2-1 <- wall-slot",
+     "cell-3-1 <- wall-slot",
+     "cell-4-1 <- wall-slot",
+     "cell-5-1 <- wall-slot",
+     "cell-6-1 <- wall-slot",
+     "cell-7-1 <- wall-slot",
+     "cell-8-1 <- wall-slot",
+     "cell-0-2 <- wall-slot",
+     "cell-1-2 <- wall-slot",
+     "cell-2-2 <- wall-slot",
+     "cell-3-2 <- wall-slot",
+     "cell-4-2 <- wall-slot",
+     "cell-5-2 <- wall-slot",
+     "cell-6-2 <- wall-slot",
+     "cell-7-2 <- wall-slot",
+     "cell-8-2 <- wall-slot",
+     "cell-0-3 <- wall-slot",
+     "cell-1-3 <- wall-slot",
+     "cell-2-3 <- wall-slot",
+     "cell-3-3 <- wall-slot",
+     "cell-4-3 <- wall-slot",
+     "cell-5-3 <- wall-slot",
+     "cell-6-3 <- wall-slot",
+     "cell-7-3 <- wall-slot",
+     "cell-8-3 <- wall-slot",
+     "cell-0-4 <- wall-slot",
+     "cell-1-4 <- wall-slot",
+     "cell-2-4 <- wall-slot",
+     "cell-3-4 <- wall-slot",
+     "cell-4-4 <- wall-slot",
+     "cell-5-4 <- wall-slot",
+     "cell-6-4 <- wall-slot",
+     "cell-7-4 <- wall-slot",
+     "cell-8-4 <- wall-slot",
+     "cell-0-5 <- wall-slot",
+     "cell-1-5 <- wall-slot",
+     "cell-2-5 <- wall-slot",
+     "cell-3-5 <- wall-slot",
+     "cell-4-5 <- wall-slot",
+     "cell-5-5 <- wall-slot",
+     "cell-6-5 <- wall-slot",
+     "cell-7-5 <- wall-slot",
+     "cell-8-5 <- wall-slot",
+     "cell-0-6 <- wall-slot",
+     "cell-1-6 <- wall-slot",
+     "cell-2-6 <- wall-slot",
+     "cell-3-6 <- wall-slot",
+     "cell-4-6 <- wall-slot",
+     "cell-5-6 <- wall-slot",
+     "cell-6-6 <- wall-slot",
+     "cell-7-6 <- wall-slot",
+     "cell-8-6 <- wall-slot",
+     "cell-0-7 <- wall-slot",
+     "cell-1-7 <- wall-slot",
+     "cell-2-7 <- wall-slot",
+     "cell-3-7 <- wall-slot",
+     "cell-4-7 <- wall-slot",
+     "cell-5-7 <- wall-slot",
+     "cell-6-7 <- wall-slot",
+     "cell-7-7 <- wall-slot",
+     "cell-8-7 <- wall-slot",
+     "cell-0-8 <- wall-slot",
+     "cell-1-8 <- wall-slot",
+     "cell-2-8 <- wall-slot",
+     "cell-3-8 <- wall-slot",
+     "cell-4-8 <- wall-slot",
+     "cell-5-8 <- wall-slot",
+     "cell-6-8 <- wall-slot",
+     "cell-7-8 <- wall-slot",
+     "cell-8-8 <- wall-slot"
+    ],
+    "truncated": [],
+    "cells": "81 cells, 36.1px",
+    "n": 86
+   },
+   "settings-game": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "pause": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 3
+   },
+   "exit-confirm": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 2
+   },
+   "menu-continue": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 9
+   },
+   "resumeOk": true,
+   "result": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 2
+   },
+   "game-bot": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 36.1px",
+    "n": 86
+   },
+   "botUnstartedExitAsks": 0,
+   "game-daily": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 36.1px",
+    "n": 86
+   },
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-cyrillic.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-avatar.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  },
+  "430x932": {
+   "menu": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 8
+   },
+   "settings-menu": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "mode": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "difficulty": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "chars": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "rooms": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 4
+   },
+   "achievements": {
+    "hScroll": 0,
+    "small": [
+     "ach-tab-badges 186x38",
+     "ach-tab-stats 186x38"
+    ],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 15
+   },
+   "stats": {
+    "hScroll": 0,
+    "small": [
+     "ach-tab-badges 186x38",
+     "ach-tab-stats 186x38"
+    ],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "tutorial": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 39.9px",
+    "n": 85
+   },
+   "game-pvp": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 39.9px",
+    "n": 86
+   },
+   "game-wall": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [
+     "cell-0-0 <- wall-slot",
+     "cell-1-0 <- wall-slot",
+     "cell-2-0 <- wall-slot",
+     "cell-3-0 <- wall-slot",
+     "cell-4-0 <- wall-slot",
+     "cell-5-0 <- wall-slot",
+     "cell-6-0 <- wall-slot",
+     "cell-7-0 <- wall-slot",
+     "cell-8-0 <- wall-slot",
+     "cell-0-1 <- wall-slot",
+     "cell-1-1 <- wall-slot",
+     "cell-2-1 <- wall-slot",
+     "cell-3-1 <- wall-slot",
+     "cell-4-1 <- wall-slot",
+     "cell-5-1 <- wall-slot",
+     "cell-6-1 <- wall-slot",
+     "cell-7-1 <- wall-slot",
+     "cell-8-1 <- wall-slot",
+     "cell-0-2 <- wall-slot",
+     "cell-1-2 <- wall-slot",
+     "cell-2-2 <- wall-slot",
+     "cell-3-2 <- wall-slot",
+     "cell-4-2 <- wall-slot",
+     "cell-5-2 <- wall-slot",
+     "cell-6-2 <- wall-slot",
+     "cell-7-2 <- wall-slot",
+     "cell-8-2 <- wall-slot",
+     "cell-0-3 <- wall-slot",
+     "cell-1-3 <- wall-slot",
+     "cell-2-3 <- wall-slot",
+     "cell-3-3 <- wall-slot",
+     "cell-4-3 <- wall-slot",
+     "cell-5-3 <- wall-slot",
+     "cell-6-3 <- wall-slot",
+     "cell-7-3 <- wall-slot",
+     "cell-8-3 <- wall-slot",
+     "cell-0-4 <- wall-slot",
+     "cell-1-4 <- wall-slot",
+     "cell-2-4 <- wall-slot",
+     "cell-3-4 <- wall-slot",
+     "cell-4-4 <- wall-slot",
+     "cell-5-4 <- wall-slot",
+     "cell-6-4 <- wall-slot",
+     "cell-7-4 <- wall-slot",
+     "cell-8-4 <- wall-slot",
+     "cell-0-5 <- wall-slot",
+     "cell-1-5 <- wall-slot",
+     "cell-2-5 <- wall-slot",
+     "cell-3-5 <- wall-slot",
+     "cell-4-5 <- wall-slot",
+     "cell-5-5 <- wall-slot",
+     "cell-6-5 <- wall-slot",
+     "cell-7-5 <- wall-slot",
+     "cell-8-5 <- wall-slot",
+     "cell-0-6 <- wall-slot",
+     "cell-1-6 <- wall-slot",
+     "cell-2-6 <- wall-slot",
+     "cell-3-6 <- wall-slot",
+     "cell-4-6 <- wall-slot",
+     "cell-5-6 <- wall-slot",
+     "cell-6-6 <- wall-slot",
+     "cell-7-6 <- wall-slot",
+     "cell-8-6 <- wall-slot",
+     "cell-0-7 <- wall-slot",
+     "cell-1-7 <- wall-slot",
+     "cell-2-7 <- wall-slot",
+     "cell-3-7 <- wall-slot",
+     "cell-4-7 <- wall-slot",
+     "cell-5-7 <- wall-slot",
+     "cell-6-7 <- wall-slot",
+     "cell-7-7 <- wall-slot",
+     "cell-8-7 <- wall-slot",
+     "cell-0-8 <- wall-slot",
+     "cell-1-8 <- wall-slot",
+     "cell-2-8 <- wall-slot",
+     "cell-3-8 <- wall-slot",
+     "cell-4-8 <- wall-slot",
+     "cell-5-8 <- wall-slot",
+     "cell-6-8 <- wall-slot",
+     "cell-7-8 <- wall-slot",
+     "cell-8-8 <- wall-slot"
+    ],
+    "truncated": [],
+    "cells": "81 cells, 39.9px",
+    "n": 86
+   },
+   "settings-game": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 7
+   },
+   "pause": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 3
+   },
+   "exit-confirm": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 2
+   },
+   "menu-continue": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 9
+   },
+   "resumeOk": true,
+   "result": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": null,
+    "n": 2
+   },
+   "game-bot": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 39.9px",
+    "n": 86
+   },
+   "botUnstartedExitAsks": 0,
+   "game-daily": {
+    "hScroll": 0,
+    "small": [],
+    "clipped": [],
+    "covered": [],
+    "truncated": [],
+    "cells": "81 cells, 39.9px",
+    "n": 86
+   },
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/logo.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-characters.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-rooms.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-achievements.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-how-to-play.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-avatar.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  }
+ },
+ "serverMisses": [],
+ "bot": {
+  "easy": {
+   "human": 8,
+   "ms": 3909,
+   "botThinkMaxMs": 555,
+   "botThinkAvgMs": 203,
+   "wallsOnBoard": 0,
+   "botWallsUsed": 0,
+   "ruleErrs": [],
+   "result": "Вы победили! Тимур 1 : 0 Ника",
+   "statsBot": {
+    "pvp": {
+     "games": 0,
+     "wins": 0,
+     "losses": 0,
+     "streak": 0,
+     "best": 0,
+     "fastest": 0,
+     "last": -1
+    },
+    "easy": {
+     "games": 1,
+     "wins": 1,
+     "losses": 0,
+     "streak": 1,
+     "best": 1,
+     "fastest": 8,
+     "last": -1
+    },
+    "medium": {
+     "games": 0,
+     "wins": 0,
+     "losses": 0,
+     "streak": 0,
+     "best": 0,
+     "fastest": 0,
+     "last": -1
+    },
+    "hard": {
+     "games": 0,
+     "wins": 0,
+     "losses": 0,
+     "streak": 0,
+     "best": 0,
+     "fastest": 0,
+     "last": -1
+    }
+   },
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-cyrillic.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  },
+  "medium": {
+   "human": 7,
+   "ms": 3492,
+   "botThinkMaxMs": 879,
+   "botThinkAvgMs": 260,
+   "wallsOnBoard": 0,
+   "botWallsUsed": 0,
+   "ruleErrs": [],
+   "result": "Победил бот Тимур 0 : 1 Ника",
+   "statsBot": {
+    "pvp": {
+     "games": 0,
+     "wins": 0,
+     "losses": 0,
+     "streak": 0,
+     "best": 0,
+     "fastest": 0,
+     "last": -1
+    },
+    "easy": {
+     "games": 0,
+     "wins": 0,
+     "losses": 0,
+     "streak": 0,
+     "best": 0,
+     "fastest": 0,
+     "last": -1
+    },
+    "medium": {
+     "games": 1,
+     "wins": 0,
+     "losses": 1,
+     "streak": 0,
+     "best": 0,
+     "fastest": 0,
+     "last": -1
+    },
+    "hard": {
+     "games": 0,
+     "wins": 0,
+     "losses": 0,
+     "streak": 0,
+     "best": 0,
+     "fastest": 0,
+     "last": -1
+    }
+   },
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-cyrillic.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED"
+   ]
+  },
+  "hard": {
+   "human": 14,
+   "ms": 10749,
+   "botThinkMaxMs": 854,
+   "botThinkAvgMs": 404,
+   "wallsOnBoard": 7,
+   "botWallsUsed": 7,
+   "ruleErrs": [],
+   "result": "Победил бот Тимур 0 : 1 Ника",
+   "statsBot": {
+    "pvp": {
+     "games": 0,
+     "wins": 0,
+     "losses": 0,
+     "streak": 0,
+     "best": 0,
+     "fastest": 0,
+     "last": -1
+    },
+    "easy": {
+     "games": 0,
+     "wins": 0,
+     "losses": 0,
+     "streak": 0,
+     "best": 0,
+     "fastest": 0,
+     "last": -1
+    },
+    "medium": {
+     "games": 0,
+     "wins": 0,
+     "losses": 0,
+     "streak": 0,
+     "best": 0,
+     "fastest": 0,
+     "last": -1
+    },
+    "hard": {
+     "games": 1,
+     "wins": 0,
+     "losses": 1,
+     "streak": 0,
+     "best": 0,
+     "fastest": 0,
+     "last": -1
+    }
+   },
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/logo.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-characters.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-rooms.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-achievements.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-how-to-play.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-avatar.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  }
+ },
+ "wallGeom": [
+  "wall-H-0-0: start 1.6 end -1.6 centerOff -0.0 (cell 32.8)",
+  "wall-V-7-7: start 1.6 end -1.6 centerOff -0.0 (cell 32.8)",
+  "wall-H-3-4: start 1.6 end -1.6 centerOff 0.0 (cell 32.8)"
+ ],
+ "wallGeomLogs": [
+  "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-cyrillic.woff2 net::ERR_ABORTED",
+  "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED",
+  "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-avatar.webp net::ERR_ABORTED",
+  "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-front.webp net::ERR_ABORTED",
+  "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+  "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+  "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+  "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+  "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+ ],
+ "save": {
+  "garbage": {
+   "keys": [
+    "room404.save"
+   ],
+   "continueShown": 0,
+   "score": "Счёт 0:0",
+   "settings": {
+    "hints": true,
+    "confirm": true,
+    "vibro": true,
+    "sound": true,
+    "music": false
+   },
+   "v": 2,
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-cyrillic.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED"
+   ]
+  },
+  "wrongTypes": {
+   "keys": [
+    "room404.save"
+   ],
+   "continueShown": 0,
+   "score": "Счёт 0:0",
+   "settings": {
+    "hints": true,
+    "confirm": true,
+    "vibro": true,
+    "sound": true,
+    "music": false
+   },
+   "v": 2,
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/logo.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-characters.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-rooms.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-achievements.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-how-to-play.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-avatar.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  },
+  "illegalResume": {
+   "keys": [
+    "room404.save"
+   ],
+   "continueShown": 0,
+   "score": "Счёт 1:1",
+   "settings": {
+    "hints": true,
+    "confirm": true,
+    "vibro": true,
+    "sound": true,
+    "music": false
+   },
+   "v": 2,
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/logo.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-characters.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-rooms.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-achievements.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-how-to-play.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-avatar.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  },
+  "future": {
+   "keys": [
+    "room404.save"
+   ],
+   "continueShown": 0,
+   "score": "Счёт 2:0",
+   "settings": {
+    "hints": true,
+    "confirm": true,
+    "vibro": true,
+    "sound": true,
+    "music": false
+   },
+   "v": 2,
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/logo.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-characters.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-rooms.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-achievements.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-how-to-play.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-avatar.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  },
+  "nullValue": {
+   "keys": [
+    "room404.save"
+   ],
+   "continueShown": 0,
+   "score": "Счёт 0:0",
+   "settings": {
+    "hints": true,
+    "confirm": true,
+    "vibro": true,
+    "sound": true,
+    "music": false
+   },
+   "v": 2,
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/logo.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-characters.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-rooms.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-achievements.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-how-to-play.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-avatar.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  },
+  "legacyV1": {
+   "keys": [
+    "room404.save"
+   ],
+   "continueShown": 0,
+   "score": "Счёт 3:2",
+   "settings": {
+    "hints": false,
+    "confirm": true,
+    "vibro": false,
+    "sound": true,
+    "music": false
+   },
+   "v": 2,
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-cyrillic.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-avatar.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  },
+  "reloadDuringBotTurn": {
+   "label": "Продолжить Бот · сложный · ход 2",
+   "plies": "p0 {\"c\":4,\"r\":7} turn 0",
+   "rules": [],
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/logo.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-walk.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-characters.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-rooms.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-achievements.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/menu-how-to-play.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/hero-avatar.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-front.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  }
+ },
+ "motion": {
+  "normal": {
+   "lite": false,
+   "running": 9,
+   "infinite": 6,
+   "enterMs": 1837,
+   "moveSettleMs": 525,
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  },
+  "reduced": {
+   "lite": true,
+   "running": 0,
+   "infinite": 0,
+   "enterMs": 238,
+   "moveSettleMs": 472,
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-cyrillic.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+   ]
+  },
+  "lite-cpu2": {
+   "lite": true,
+   "running": 6,
+   "infinite": 4,
+   "enterMs": 1807,
+   "moveSettleMs": 543,
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-cyrillic.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED"
+   ]
+  }
+ },
+ "audio": {
+  "beforeGesture": 0,
+  "afterHover": 0,
+  "afterTap": {
+   "n": 1,
+   "activation": true,
+   "state": "running"
+  },
+  "toggled": {
+   "n": 1,
+   "state": "running",
+   "aria": [
+    "set-hints=true",
+    "set-confirm=true",
+    "set-sound=false",
+    "set-music=true",
+    "set-vibro=true"
+   ]
+  },
+  "logs": [
+   "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-cyrillic.woff2 net::ERR_ABORTED",
+   "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED"
+  ],
+  "noWebAudioLogs": [
+   "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED",
+   "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+  ],
+  "throwingVibrateLogs": [
+   "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-cyrillic.woff2 net::ERR_ABORTED",
+   "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED",
+   "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-side.webp net::ERR_ABORTED",
+   "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-win.webp net::ERR_ABORTED",
+   "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-lose.webp net::ERR_ABORTED",
+   "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-top.webp net::ERR_ABORTED",
+   "requestfailed http://127.0.0.1:4181/ROOM404/assets/heroine-avatar.webp net::ERR_ABORTED"
+  ]
+ },
+ "perf": {
+  "cpu1x": {
+   "nav": {
+    "dcl": 22,
+    "load": 22,
+    "fcp": 88,
+    "requests": 24,
+    "kbByType": {
+     "js": 280,
+     "css": 47,
+     "webp": 1188,
+     "woff2": 48
+    },
+    "kbTotal": 1564
+   },
+   "menuFps": {
+    "fps": 60,
+    "worstFrameMs": 17
+   },
+   "walkFps": [
+    {
+     "fps": 61,
+     "worstFrameMs": 17
+    },
+    {
+     "fps": 61,
+     "worstFrameMs": 17
+    },
+    {
+     "fps": 61,
+     "worstFrameMs": 17
+    },
+    {
+     "fps": 61,
+     "worstFrameMs": 17
+    },
+    {
+     "fps": 61,
+     "worstFrameMs": 17
+    },
+    {
+     "fps": 61,
+     "worstFrameMs": 17
+    },
+    {
+     "fps": 62,
+     "worstFrameMs": 17
+    }
+   ],
+   "longTasksDuringPlay": [],
+   "longTasksDuringLoad": [
+    {
+     "s": 3621,
+     "d": 72
+    }
+   ],
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-cyrillic.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED"
+   ]
+  },
+  "cpu4x": {
+   "nav": {
+    "dcl": 60,
+    "load": 60,
+    "fcp": 228,
+    "requests": 24,
+    "kbByType": {
+     "js": 280,
+     "css": 47,
+     "webp": 1188,
+     "woff2": 48
+    },
+    "kbTotal": 1564
+   },
+   "menuFps": {
+    "fps": 60,
+    "worstFrameMs": 17
+   },
+   "walkFps": [
+    {
+     "fps": 61,
+     "worstFrameMs": 17
+    },
+    {
+     "fps": 61,
+     "worstFrameMs": 17
+    },
+    {
+     "fps": 61,
+     "worstFrameMs": 17
+    },
+    {
+     "fps": 61,
+     "worstFrameMs": 17
+    },
+    {
+     "fps": 61,
+     "worstFrameMs": 17
+    },
+    {
+     "fps": 61,
+     "worstFrameMs": 17
+    },
+    {
+     "fps": 56,
+     "worstFrameMs": 67
+    }
+   ],
+   "longTasksDuringPlay": [
+    {
+     "s": 11021,
+     "d": 53
+    },
+    {
+     "s": 11262,
+     "d": 56
+    }
+   ],
+   "longTasksDuringLoad": [
+    {
+     "s": 3778,
+     "d": 72
+    },
+    {
+     "s": 5072,
+     "d": 78
+    }
+   ],
+   "logs": [
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-cyrillic.woff2 net::ERR_ABORTED",
+    "requestfailed http://127.0.0.1:4181/ROOM404/fonts/onest-latin.woff2 net::ERR_ABORTED"
+   ]
+  }
+ }
+}
