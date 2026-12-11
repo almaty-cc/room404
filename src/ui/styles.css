@@ -81,12 +81,13 @@ img { -webkit-user-drag:none; }
 .tile { position:absolute; border-radius:24%; display:grid; place-items:center; padding:0; overflow:visible;
   background:radial-gradient(120% 100% at 30% 18%, #fff 0, #FFF8F1 38%, #FDE8D6 100%);
   box-shadow: inset 0 1.5px 0 #fff, inset 0 -2.5px 0 rgba(222,140,80,.35), 0 1.5px 2px rgba(150,70,20,.28);
-  transition:filter var(--d2) var(--ease), transform var(--t-release) var(--ease-spring); }
-.tile::after { content:""; position:absolute; left:16%; top:12%; width:40%; height:22%; border-radius:50%; background:rgba(255,255,255,.75); filter:blur(.6px); pointer-events:none; }
+  transition:transform var(--t-release) var(--ease-spring); }
+/* Без filter на плитках: 81 плитка с filter/blur и их одновременная анимация роняли вкладку iOS Safari в режиме стены */
+.tile::after { content:""; position:absolute; left:16%; top:12%; width:40%; height:22%; border-radius:50%; background:radial-gradient(closest-side, rgba(255,255,255,.8), rgba(255,255,255,.6) 70%, rgba(255,255,255,0)); pointer-events:none; }
 .tile.goal-0 { background:radial-gradient(120% 100% at 30% 18%, #fff 0, #F3F5FF 38%, #DCE3FF 100%); }
 .tile.goal-1 { background:radial-gradient(120% 100% at 30% 18%, #fff 0, #FFF2F0 38%, #FFD9D4 100%); }
 .tile:active { transform:scale(.92); transition-duration:var(--t-press); }
-.board.wallmode .tile { filter:saturate(.85) brightness(.97); }
+.board.wallmode .tile { opacity:.9; }
 /* Возможные ходы — яркие плитки цвета игрока со стрелкой и пульсом */
 .tile.move { z-index:1; animation:pop .32s var(--ease-spring) both; animation-delay:calc(var(--i, 0) * 12ms); }
 .tile.move.p0 { --mc:var(--p0); --mc-hi:var(--p0-hi); --mc-lo:var(--p0-lo); } .tile.move.p1 { --mc:var(--p1); --mc-hi:var(--p1-hi); --mc-lo:var(--p1-lo); }
@@ -121,9 +122,10 @@ img { -webkit-user-drag:none; }
 .wall.ghost { opacity:.38; animation:none; }
 .wall.ghost.bad { --c-hi:#FF9A8F; --c:var(--error); --c-lo:#A81E17; }
 @keyframes breath { from { opacity:.95; } to { opacity:.55; } }
-.slots { position:absolute; inset:0; z-index:5; border-radius:6.5%; cursor:crosshair; }
-.dot { position:absolute; width:2.8%; height:2.8%; margin:-1.4% 0 0 -1.4%; border-radius:50%; background:#fff; pointer-events:none;
-  box-shadow:0 0 0 1.5px color-mix(in srgb, var(--wm, #000) 55%, transparent), 0 1px 3px rgba(80,30,0,.35); animation:pop .3s var(--ease-spring) both; animation-delay:calc(var(--i, 0) * 10ms); }
+.slots { position:absolute; inset:0; z-index:5; border-radius:6.5%; cursor:crosshair; animation:slots-in .25s var(--ease) both; }
+@keyframes slots-in { from { opacity:0; } }
+.dot {position:absolute; width:2.8%; height:2.8%; margin:-1.4% 0 0 -1.4%; border-radius:50%; background:#fff; pointer-events:none;
+  box-shadow:0 0 0 1.5px color-mix(in srgb, var(--wm, #000) 55%, transparent), 0 1px 3px rgba(80,30,0,.35); }
 .board.wallmode.p0 .dot { --wm:var(--p0); } .board.wallmode.p1 .dot { --wm:var(--p1); }
 .dot.on { opacity:0; }
 
@@ -196,7 +198,7 @@ img { -webkit-user-drag:none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .play:not(:disabled), .tile.move, .tile.move::before, .wall, .wall.preview, .dot, .pawn.turn .ht-ring { animation:none; }
+  .play:not(:disabled), .tile.move, .tile.move::before, .wall, .wall.preview, .slots, .pawn.turn .ht-ring { animation:none; }
   .pawn { transition:none; }
   .sheet, .r-card, .r-btns, .modal, .r-title, .r-hero.winner, .r-hero.loser { animation:g-fade .15s linear both; }
   .r-glow, .confetti { display:none; }
