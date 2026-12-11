@@ -18,7 +18,7 @@ describe('save: версия схемы, миграция, валидация', 
     const d = loadSave(mem());
     expect(d.v).toBe(SCHEMA_VERSION);
     expect(d.score).toEqual([0, 0]);
-    expect(d.settings).toEqual({ hints: true, confirm: true, vibro: true, sound: true, music: false });
+    expect(d.settings).toEqual({ hints: true, confirm: true, vibro: true, sound: true, music: true });
     expect(d.resume).toBeNull();
   });
 
@@ -105,5 +105,12 @@ describe('save: незавершённая партия', () => {
     const d = migrate({ v: 2, score: [1, 1], resume: { ...ok, game: 'x' } });
     expect(d.resume).toBeNull();
     expect(d.score).toEqual([1, 1]);
+  });
+});
+
+describe('save v3: music on by default', () => {
+  it('v2 save with music off gets music on once; v3 keeps the choice', () => {
+    expect(migrate({ v: 2, settings: { music: false, sound: false } }).settings).toMatchObject({ music: true, sound: false });
+    expect(migrate({ v: 3, settings: { music: false } }).settings.music).toBe(false);
   });
 });

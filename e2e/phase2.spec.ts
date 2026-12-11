@@ -65,13 +65,13 @@ test('settings: sound and music toggles persist', async ({ page, logs }) => {
   await openFresh(page);
   await T(page, 'menu-settings').click();
   await expect(T(page, 'set-sound')).toHaveAttribute('aria-checked', 'true');
-  await expect(T(page, 'set-music')).toHaveAttribute('aria-checked', 'false');
+  await expect(T(page, 'set-music')).toHaveAttribute('aria-checked', 'true'); // музыка по умолчанию включена
   await T(page, 'set-music').click();
   await T(page, 'set-sound').click();
   await T(page, 'set-close').click();
   await page.reload();
   await T(page, 'menu-settings').click();
-  await expect(T(page, 'set-music')).toHaveAttribute('aria-checked', 'true');
+  await expect(T(page, 'set-music')).toHaveAttribute('aria-checked', 'false');
   await expect(T(page, 'set-sound')).toHaveAttribute('aria-checked', 'false');
 });
 

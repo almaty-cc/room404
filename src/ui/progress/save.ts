@@ -9,12 +9,13 @@ import {
 } from './progress';
 
 export const SAVE_KEY = 'room404.save';
-export const SCHEMA_VERSION = 2;
+/** v3: музыка по умолчанию включена; у сохранений v1/v2 она включается один раз при миграции. */
+export const SCHEMA_VERSION = 3;
 /** Ключ Phase 1 (v1): { score, settings: { hints, confirm, vibro } }. */
 export const LEGACY_KEYS = ['room404.v1'] as const;
 
 export interface Settings { hints: boolean; confirm: boolean; vibro: boolean; sound: boolean; music: boolean }
-export const defaultSettings = (): Settings => ({ hints: true, confirm: true, vibro: true, sound: true, music: false });
+export const defaultSettings = (): Settings => ({ hints: true, confirm: true, vibro: true, sound: true, music: true });
 
 /** Незавершённая партия для «Продолжить». owners: -1 — нейтральная стена испытания дня. */
 export interface SavedGame {
@@ -134,8 +135,10 @@ export function resumeOf(x: unknown): SavedGame | null {
 export function migrate(raw: unknown): SaveData {
   if (!isObj(raw)) return defaultSave();
   const v = typeof raw.v === 'number' ? raw.v : 1;
-  if (v < 2) return { ...defaultSave(), settings: settingsOf(raw.settings), score: scoreOf(raw.score) };
-  return { v: SCHEMA_VERSION, settings: settingsOf(raw.settings), score: scoreOf(raw.score), profile: profileOf(raw.profile), resume: resumeOf(raw.resume) };
+  const settings = settingsOf(raw.settings);
+  if (v < 3) settings.music = true; // до v3 музыка была выключена по умолчанию
+  if (v < 2) return { ...defaultSave(), settings, score: scoreOf(raw.score) };
+  return { v: SCHEMA_VERSION, settings, score: scoreOf(raw.score), profile: profileOf(raw.profile), resume: resumeOf(raw.resume) };
 }
 
 type Store = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>;

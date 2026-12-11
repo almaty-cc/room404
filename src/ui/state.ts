@@ -9,7 +9,7 @@ import {
   emptyTally, noteAction, pickHero, recordGame, roomUnlocked, unlockAchievements,
   type Profile, type RoomId, type Tally,
 } from './progress/progress';
-import { loadSave, writeSave, type SavedGame, type Settings } from './progress/save';
+import { loadSave, SCHEMA_VERSION, writeSave, type SavedGame, type Settings } from './progress/save';
 
 export type { Settings } from './progress/save';
 export type Screen = 'menu' | 'difficulty' | 'game' | 'result' | 'tutorial';
@@ -84,7 +84,7 @@ export function snapshot(s: UIState): SavedGame {
 /** Что сохранить: в партии — её снимок (если начата), иначе — отложенная партия. */
 export function persist(s: UIState) {
   const resume = s.screen === 'game' ? (gameStarted(s) ? snapshot(s) : null) : s.resume;
-  writeSave({ v: 2, settings: s.settings, score: s.score, profile: s.profile, resume });
+  writeSave({ v: SCHEMA_VERSION, settings: s.settings, score: s.score, profile: s.profile, resume });
 }
 
 export function inputBlocked(s: UIState): boolean {
